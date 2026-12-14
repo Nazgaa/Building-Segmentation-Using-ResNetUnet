@@ -25,11 +25,11 @@ The mean of the city scores is **0.750 on seen cities** and **0.549 on unseen ci
 ### Examples
 Vienna (seen during training):
 
-![Vienna prediction](Example pictures/example_vienna.png)
+![Vienna prediction](Example%20pictures/example_vienna.png)
 
 Kitsap County (unseen):
 
-![Kitsap prediction](Example pictures/example_kitsap.png)
+![Kitsap prediction](Example%20pictures/example_kitsap.png)
 
 ## Run it
 1. `pip install -r requirements.txt`
